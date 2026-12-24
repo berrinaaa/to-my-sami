@@ -239,7 +239,7 @@ button {
 /* Main Heading */
 #tree-scene h2 {
     font-family: 'Italianno', cursive;
-    font-size: 70px;
+    font-size: 40px;
     font-weight: 400;
     line-height: 0.8;
     transform: translateY(10px);
@@ -261,7 +261,7 @@ button {
     }
 
     #tree-scene h2 {
-        font-size: 43px;
+        font-size: 30px;
         margin-bottom: 30px;
     }
 
@@ -419,7 +419,7 @@ button {
 
 .letter-greeting {
     font-family: 'Italianno', cursive;
-    font-size: 38px;
+    font-size: 28px;
     color: var(--maroon);
 }
 
